@@ -1,4 +1,4 @@
-![DB Diagram](<iframe width="560" height="315" src='https://dbdiagram.io/embed/60db722edd6a597148254353'> </iframe>)
+
 
 
 # **Database Schema**
