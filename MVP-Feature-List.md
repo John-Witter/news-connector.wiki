@@ -10,8 +10,20 @@ news-connector is a news aggregator that allows users to view headlines througho
 
 ## Hosting on Heroku
 
-## Articles 
+## Articles / Newsfeed
 * Articles are pulled from [News API](https://newsapi.org/) 
     * an openly available news api with "news articles published by over 80,000 worldwide sources"
 * Logged out and logged in users can view a newsfeed with generic tags
     * generic tags: Headlines, USA, World, Business, Tech, Sports, Health, Science 
+* Logged in users can customize their newsfeed by selecting their preferred tags
+* Logged in users can save articles to a list and remove saved articles from the list
+* Logged in users can 
+
+## Tags
+* Logged in users have a preferences page which includes a list of tags
+
+## Saved Articles
+
+## Friends
+
+## Shared Articles
