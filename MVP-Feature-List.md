@@ -43,6 +43,7 @@ news-connector is a news aggregator that allows users to view headlines througho
 #### Weather
 * Logged out users will see the weather / forecast for a random (per page load) default city
     * Default cities: NY, SF, LA, London, Paris, Tokyo
-
+* Logged in users can enter a zip code / location to get weather for a particular spot
+* (bonus: display weather by user's geo-location)
 
 ## Shared Articles
