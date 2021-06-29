@@ -15,3 +15,7 @@
 ## `/api/userTags`
 * `GET /:id` returns all tags that a given user has selected
 * `POST /:id` adds a tag to the current user's selected tags
+
+## `/api/saved`
+* `GET /:id` returns all saved articles for the given user
+* `POST /:id` adds an article to the user's saved articles list
