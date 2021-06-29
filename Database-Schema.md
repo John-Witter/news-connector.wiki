@@ -32,14 +32,14 @@
 | itemURL        | varchar   | not null              |
 
 
-## **`friends`**
+## **`friends (bonus)`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
 | id             | int       | not null, primary key |
 | userId1        | int       | not null, foreign key |
 | userId2        | int       | not null, foreign key |
 
-## **`shared`**
+## **`shared (bonus)`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
 | id             | int       | not null, primary key |
