@@ -1,4 +1,4 @@
-
+![DB Diagram](https://github.com/John-Witter/news-connector/blob/main/news-connector%20db%20schema%20(1).png)
 
 
 # **Database Schema**
