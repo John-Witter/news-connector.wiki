@@ -32,6 +32,13 @@
 | userId2        | int       | not null, foreign key |
 | itemURL        | varchar   | not null              |
 
+## **`saved`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| userId1        | int       | not null, foreign key |
+| itemURL        | varchar   | not null              |
+
 ## **`interests`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
