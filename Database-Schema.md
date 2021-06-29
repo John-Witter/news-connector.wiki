@@ -10,3 +10,11 @@
 | hashedPassword | varchar   | not null              |
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
+
+## **`friends`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| userId1        | int       | not null, foreign key |
+| userId2        | int       | not null, foreign key |
+
