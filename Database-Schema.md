@@ -31,3 +31,10 @@
 | userId1        | int       | not null, foreign key |
 | userId2        | int       | not null, foreign key |
 | itemURL        | varchar   | not null              |
+
+## **`interests`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| userId         | int       | not null, foreign key |
+| tag            | int       | not null, foreign key |
