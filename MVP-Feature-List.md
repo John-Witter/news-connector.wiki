@@ -1,0 +1,8 @@
+# MVP List
+news-connector is a news aggregator that allows users to view headlines throughout various categories. Users are able to customize their news feed and view their preferred topics via tags. Users are able to save articles. Users are able to befriend other users and share articles with their friends.
+## Account System
+* Users can sign up, log in, and log out.
+* Users can use a demo log in to try the site.
+* Users can't use certain features without logging in (tagging categories, friends, saving / sharing articles).
+* Logged in users are directed to a page showing their personalized news feed.
+* Logged out users are directed to a page showing the unpersonalized / general news feed.
