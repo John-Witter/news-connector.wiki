@@ -8,4 +8,10 @@
 * `POST /login` logs in a user
 * `DELETE /` logs out the user
 
+## `/api/tags`
+* `GET /` returns info for all tags in the db
+* `POST /` adds a tag to the db
 
+## `/api/userTags`
+* `GET /:id` returns all tags that a given user has selected
+* `POST /:id` adds a tag to the current user's selected tags
