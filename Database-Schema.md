@@ -39,7 +39,7 @@
 | userId1        | int       | not null, foreign key |
 | itemURL        | varchar   | not null              |
 
-## **`interests`**
+## **`userTags`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
 | id             | int       | not null, primary key |
