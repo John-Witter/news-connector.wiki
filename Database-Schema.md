@@ -11,26 +11,18 @@
 | createdAt      | datetime  | not null              |
 | updatedAt      | datetime  | not null              |
 
-## **`friends`**
-| column name    | data type | details               |
-| -------------- | --------- | --------------------- |
-| id             | int       | not null, primary key |
-| userId1        | int       | not null, foreign key |
-| userId2        | int       | not null, foreign key |
-
 ## **`tags`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
 | id             | int       | not null, primary key |
 | title          | varchar   | not null, unique      |
 
-## **`shared`**
+## **`userTags`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
 | id             | int       | not null, primary key |
-| userId1        | int       | not null, foreign key |
-| userId2        | int       | not null, foreign key |
-| itemURL        | varchar   | not null              |
+| userId         | int       | not null, foreign key |
+| tag            | int       | not null, foreign key |
 
 ## **`saved`**
 | column name    | data type | details               |
@@ -39,9 +31,18 @@
 | userId1        | int       | not null, foreign key |
 | itemURL        | varchar   | not null              |
 
-## **`userTags`**
+
+## **`friends`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
 | id             | int       | not null, primary key |
-| userId         | int       | not null, foreign key |
-| tag            | int       | not null, foreign key |
+| userId1        | int       | not null, foreign key |
+| userId2        | int       | not null, foreign key |
+
+## **`shared`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| userId1        | int       | not null, foreign key |
+| userId2        | int       | not null, foreign key |
+| itemURL        | varchar   | not null              |
