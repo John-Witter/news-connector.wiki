@@ -25,6 +25,9 @@ news-connector is a news aggregator that allows users to view headlines througho
 * Logged in users newsfeeds are customized to include articles corresponding to those selected tags
 
 ## Saved Articles
+* Articles can be saved
+* Saved articles can be viewed by going to a `Saved Articles` page
+*
 
 ## Friends
 
