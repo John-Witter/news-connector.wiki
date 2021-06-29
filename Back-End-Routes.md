@@ -11,11 +11,14 @@
 ## `/api/tags`
 * `GET /` returns info for all tags in the db
 * `POST /` adds a tag to the db
+* `PUT /:id` changes the given tag's title
 
 ## `/api/userTags`
 * `GET /:id` returns all tags that a given user has selected
 * `POST /:id` adds a tag to the current user's selected tags
+* `DELETE /:id` delete the specified tag from the given user's selected tags
 
 ## `/api/saved`
 * `GET /:id` returns all saved articles for the given user
 * `POST /:id` adds an article to the user's saved articles list
+* `DELETE /:id` removes an article from the user's saved articles list
