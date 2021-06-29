@@ -18,3 +18,16 @@
 | userId1        | int       | not null, foreign key |
 | userId2        | int       | not null, foreign key |
 
+## **`tags`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| title          | varchar   | not null, unique      |
+
+## **`shared`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| userId1        | int       | not null, foreign key |
+| userId2        | int       | not null, foreign key |
+| itemURL        | varchar   | not null              |
