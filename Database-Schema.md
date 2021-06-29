@@ -27,8 +27,8 @@
 | id             | int       | not null, primary key |
 | userId         | int       | not null, foreign key |
 | tagId            | int       | not null, foreign key |
-    * `userId` references `users` table
-    * `tagId` references `tags` table
+    - `userId` references `users` table
+    - `tagId` references `tags` table
 
 ## **`saved`**
 | column name    | data type | details               |
