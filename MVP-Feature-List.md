@@ -12,4 +12,4 @@ news-connector is a news aggregator that allows users to view headlines througho
 
 ## Articles 
 * Articles are pulled from [News API](https://newsapi.org/) 
-** an openly available news api "news articles published by over 80,000 worldwide sources"
+    * an openly available news api "news articles published by over 80,000 worldwide sources"
