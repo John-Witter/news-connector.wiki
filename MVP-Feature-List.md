@@ -23,6 +23,7 @@ news-connector is a news aggregator that allows users to view headlines througho
 * Tags are news topics that allow users to customize their newsfeeds 
 * Logged in users have a `Preferences Page` which includes a list of selectable tags
 * Logged in users newsfeeds are customized to include articles corresponding to those selected tags
+* Selected tags correlate to the `interest` table in the database 
 
 ## Saved Articles
 * Articles can be saved
@@ -33,7 +34,13 @@ news-connector is a news aggregator that allows users to view headlines througho
 ## Bonus Features
 #### Friends
 * Users can add each other as friends
-* Friends are recommended based on shared interests
+* Users are shown a recommended friends list of users with shared interests / same selected tags
+* Users can share articles with their friends
+* Articles that have been shared with a user can be viewed on the `shared` page
+
+#### Weather
+* Logged out users will see the weather / forecast for a random (per page load) default city
+    * Default cities: NY, SF, LA, London, Paris, Tokyo
 
 
 ## Shared Articles
