@@ -17,10 +17,12 @@ news-connector is a news aggregator that allows users to view headlines througho
     * generic tags: Headlines, USA, World, Business, Tech, Sports, Health, Science 
 * Logged in users can customize their newsfeed by selecting their preferred tags
 * Logged in users can save articles to a list and remove saved articles from the list
-* Logged in users can 
+* Logged in users can share articles with their friends
 
 ## Tags
-* Logged in users have a preferences page which includes a list of tags
+* Tags are news topics that allow users to customize their newsfeeds 
+* Logged in users have a `Preferences Page` which includes a list of selectable tags
+* Logged in users newsfeeds are customized to include articles corresponding to those selected tags
 
 ## Saved Articles
 
