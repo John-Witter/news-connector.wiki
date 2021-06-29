@@ -36,7 +36,7 @@
 | id             | int       | not null, primary key |
 | userId1        | int       | not null, foreign key |
 | itemURL        | varchar   | not null              |
-
+- `userId` references `users` table
 
 ## **`friends (bonus)`**
 | column name    | data type | details               |
@@ -44,6 +44,7 @@
 | id             | int       | not null, primary key |
 | userId1        | int       | not null, foreign key |
 | userId2        | int       | not null, foreign key |
+- `userId1` and `userId2` reference `users` table
 
 ## **`shared (bonus)`**
 | column name    | data type | details               |
@@ -52,3 +53,6 @@
 | userId1        | int       | not null, foreign key |
 | userId2        | int       | not null, foreign key |
 | itemURL        | varchar   | not null              |
+- `userId1` and `userId2` reference `users` table
+
+
