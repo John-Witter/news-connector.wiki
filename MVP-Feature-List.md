@@ -31,8 +31,9 @@ news-connector is a news aggregator that allows users to view headlines througho
     * Once a saved article is deleted it is no longer visible on the `Saved Artices` page
 
 ## Bonus Features
-### Friends
+#### Friends
 * Users can add each other as friends
+* Friends are recommended based on shared interests
 
 
 ## Shared Articles
