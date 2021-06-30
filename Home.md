@@ -2,7 +2,7 @@ Welcome to the news-connector wiki!
 
 ## [MVP Feature List](https://github.com/John-Witter/news-connector/wiki/MVP-Feature-List)
 
-## [Backend Routes](https://github.com/John-Witter/news-connector/wiki/Back-End-Routes)
+## [Backend Routes](https://github.com/John-Witter/news-connector/wiki/Backend-Routes)
 
 ## [Database Schema](https://github.com/John-Witter/news-connector/wiki/Database-Schema)
 
