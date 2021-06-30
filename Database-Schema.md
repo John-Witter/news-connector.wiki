@@ -19,6 +19,13 @@
 | id             | int       | not null, primary key |
 | title          | varchar   | not null, unique      |
 
+## **`interests`**
+| column name    | data type | details               |
+| -------------- | --------- | --------------------- |
+| id             | int       | not null, primary key |
+| title          | varchar   | not null, unique      |
+| userId         | int       | not null, foreign key |
+
 ## **`userTags`**
 | column name    | data type | details               |
 | -------------- | --------- | --------------------- |
