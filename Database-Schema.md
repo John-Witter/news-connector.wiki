@@ -12,8 +12,6 @@
 | username       | varchar   | not null              |
 | email          | varchar   | not null, unique      |
 | hashedPassword | varchar   | not null              |
-| createdAt      | datetime  | not null              |
-| updatedAt      | datetime  | not null              |
 
 ## **`tags`**
 | column name    | data type | details               |
