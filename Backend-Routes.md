@@ -20,4 +20,4 @@
 * `GET /articles/:id` returns single saved article for the given article id
 * `GET /:userId` returns all saved articles for the given user
 * `POST /:id` adds an article to the user's saved articles list
-* `DELETE /:id` removes an article from the user's saved articles list
+* `DELETE /articles/:id` removes an article from the user's saved articles list
