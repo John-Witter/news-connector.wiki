@@ -17,7 +17,7 @@
 * `DELETE /:id` delete the specified tag from the given user's selected tags
 
 ## `/api/saved`
-* `GET /articles/:id` returns single article for the given article id
+* `GET /articles/:id` returns single saved article for the given article id
 * `GET /:userId` returns all saved articles for the given user
 * `POST /:id` adds an article to the user's saved articles list
 * `DELETE /:id` removes an article from the user's saved articles list
