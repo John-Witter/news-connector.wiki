@@ -10,8 +10,6 @@
 
 ## `/api/tags`
 * `GET /` returns info for all tags in the db
-* `POST /` adds a tag to the db
-* `PUT /:id` changes the given tag's title
 
 ## `/api/userTags`
 * `GET /:id` returns all tags that a given user has selected
