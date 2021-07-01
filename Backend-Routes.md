@@ -16,7 +16,7 @@
 * `POST /:userId` adds a tag to the current user's selected tags
 * `DELETE /:id` delete the specified tag from the given user's selected tags
 
-## `/api/interests
+## `/api/interests`
 * `GET /` returns all of the user's user-created interests
 * `POST /` add an interest / topic of headlines to view in the newsfeed
 * `PUT /:id` update the title of the interest with the given id
