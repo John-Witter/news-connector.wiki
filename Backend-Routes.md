@@ -12,8 +12,8 @@
 * `GET /` returns info for all tags in the db
 
 ## `/api/userTags`
-* `GET /:id` returns all tags that a given user has selected
-* `POST /:userId` adds a tag to the current user's selected tags
+* `GET /` returns all tags that current given user has selected
+* `POST /` adds a tag to the current user's selected tags
 * `DELETE /:id` delete the specified tag from the given user's selected tags
 
 ## `/api/interests`
@@ -23,7 +23,7 @@
 * `DELETE /:id` delete the interest with the given id from the user's interests
 
 ## `/api/saved`
-* `GET /articles/:id` returns single saved article for the given article id
-* `GET /:userId` returns all saved articles for the given user
+* `GET /` returns all saved articles for the current user
+* `GET /:id` returns single saved article for the given article id
 * `POST /:id` adds an article to the user's saved articles list
-* `DELETE /articles/:id` removes an article from the user's saved articles list
+* `DELETE /:id` removes an article from the user's saved articles list
