@@ -1,4 +1,4 @@
-![DB Diagram](https://github.com/John-Witter/news-connector/blob/main/news-connector%20db%20schema%20(2).png)
+![DB Diagram](https://github.com/John-Witter/news-connector/blob/main/news-connector%20db%20schema%20(3).png)
 [DB Diagram Link](https://dbdiagram.io/d/60db722edd6a597148254353)
 
 
